@@ -1,0 +1,84 @@
+# Order of the left nav. Page titles come from each .md file's front matter.
+# Add a slug here, run `python3 build.py --scaffold`, then write the page.
+
+[[section]]
+title = "Get started"
+dir   = "get-started"
+pages = ["what-is-rural-blog", "install", "update", "recommended-plugins", "options-map"]
+
+[[section]]
+title = "Site identity"
+dir   = "site-identity"
+pages = ["logo-and-title", "tagline", "site-icon", "logo-size-and-colors"]
+
+[[section]]
+title = "Header"
+dir   = "header"
+pages = ["layout", "height-and-border", "sticky", "skin", "search", "social-icons", "button"]
+
+[[section]]
+title = "Menus"
+dir   = "menus"
+pages = ["primary", "footer-menu", "social-menu", "mobile-menu", "dropdowns"]
+
+[[section]]
+title = "Blog & archives"
+dir   = "blog"
+pages = [
+  "layout", "display-modes", "columns-and-gap", "thumbnails", "excerpt-or-full",
+  "excerpt-length", "meta-position", "stacked-alignment", "archives-template",
+  "sticky-posts", "pagination",
+]
+
+[[section]]
+title = "Single post"
+dir   = "single-post"
+pages = ["layout", "header-alignment", "subtitle", "featured-image", "author-bio", "tags", "comments"]
+
+[[section]]
+title = "Pages"
+dir   = "pages"
+pages = ["layout", "title-alignment", "full-width-and-narrow"]
+
+[[section]]
+title = "Sidebar & widgets"
+dir   = "sidebar"
+pages = ["enable", "width-and-gap", "widget-styles"]
+
+[[section]]
+title = "Typography"
+dir   = "typography"
+pages = [
+  "font-picker", "body", "headings", "nav-font", "site-title-font",
+  "meta-font", "entry-titles", "system-vs-google", "custom-font",
+]
+
+[[section]]
+title = "Design & colors"
+dir   = "design"
+pages = ["container-width", "accent-color", "link-style", "header-skin", "footer-skin", "element-colors"]
+
+[[section]]
+title = "Footer"
+dir   = "footer"
+pages = ["layout", "copyright", "social", "scroll-to-top", "padding-and-border"]
+
+[[section]]
+title = "Editor & blocks"
+dir   = "editor"
+pages = ["block-support", "theme-json", "wide-and-full"]
+
+[[section]]
+title = "Translate"
+dir   = "translate"
+pages = ["translating", "po-and-mo-files", "loco-translate", "rtl"]
+
+[[section]]
+title = "Child theme"
+dir   = "child-theme"
+pages = ["create", "override-templates", "custom-css", "hooks-and-filters"]
+
+[[section]]
+title = "Reference"
+dir   = "reference"
+pages = ["faq", "common-issues", "support", "changelog"]

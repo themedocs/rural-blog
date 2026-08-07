@@ -1,0 +1,7 @@
+name     = "Rural Blog"
+version  = "1.5"
+tagline  = "A clean, fast blogging theme for WordPress"
+accent   = "#b45309"
+demo     = "https://rural-blog.owldraft.com/"
+download = "https://wordpress.org/themes/rural-blog/"
+support  = "https://wordpress.org/support/theme/rural-blog/"

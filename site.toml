@@ -1,0 +1,5 @@
+title       = "Rural Blog docs"
+# Origin only — page URLs already carry the path prefix.
+base_url    = "https://themedocs.github.io"
+path_prefix = "/rural-blog/"
+home_url    = "https://themedocs.github.io/"
