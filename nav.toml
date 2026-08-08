@@ -81,4 +81,9 @@ pages = ["create", "override-templates", "custom-css", "hooks-and-filters"]
 [[section]]
 title = "Reference"
 dir   = "reference"
-pages = ["faq", "common-issues", "support", "changelog"]
+pages = ["faq", "common-issues", "support"]
+
+[[section]]
+title = "Changelog"
+dir   = ""
+pages = ["changelog"]

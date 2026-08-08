@@ -80,7 +80,7 @@ theme drops the top padding for exactly that combination. See
 
 ## Where is the changelog?
 
-[Here](/rural-blog/reference/changelog/), and on the theme page at
+[Here](/rural-blog/changelog/), and on the theme page at
 owldraft.com.
 
 ## How do I get help?

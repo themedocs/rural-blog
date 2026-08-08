@@ -62,7 +62,7 @@ Nothing here is unusual, but it is cheap:
 1. Take a backup, or at least know that your host has one from today.
 2. Update on a staging copy first if you have one.
 3. Read the changelog — it is on the theme page, and in the
-   [Changelog](/rural-blog/reference/changelog/) here.
+   [Changelog](/rural-blog/changelog/) here.
 
 If something does look wrong after an update, see
 [Common issues](/rural-blog/reference/common-issues/).

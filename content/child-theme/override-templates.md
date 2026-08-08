@@ -82,5 +82,5 @@ that file in a later release, your copy does not get the change — including bu
 fixes.
 
 Note which files you have overridden and skim the
-[changelog](/rural-blog/reference/changelog/) at each update for changes that
+[changelog](/rural-blog/changelog/) at each update for changes that
 touch them.
