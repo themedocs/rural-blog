@@ -16,7 +16,7 @@ had.
 
 - **New:** Appearance > Rural Blog, a page of its own gathering the documentation, the live demo, the support forum and the changelog in one place. Nothing on it changes the site - every card is a link out to a page to read, so it is somewhere to start rather than another set of options to get through.
 - **New:** A welcome notice on the Dashboard and the Themes screen, pointing at that page. It is the ordinary dismissible admin notice, not a popup and not a redirect after you activate the theme, and the X means gone for good rather than gone until the next page load. Reading the page dismisses it too, and the dismissal is remembered per user, so on a blog with several editors the second one to log in still gets told where things are.
-- **Change:** The demo has moved to [rural-blog.themepreview.site](https://rural-blog.themepreview.site/) and the documentation to [themedocs.github.io/rural-blog](https://themedocs.github.io/rural-blog/). The old addresses are the ones printed in earlier releases, so the theme description, the installation notes and the changelog link all now point at the new ones.
+- **Change:** The documentation has moved to [themedocs.github.io/rural-blog](https://themedocs.github.io/rural-blog/). The old address is the one printed in earlier releases, so the theme description, the installation notes and the changelog link all now point at the new one.
 
 ## 1.5
 
