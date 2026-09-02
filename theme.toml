@@ -1,6 +1,6 @@
 name     = "Rural Blog"
 tagline  = "A clean, fast blogging theme for WordPress"
-accent   = "#b45309"
+accent   = "#0000ff"   # owldraft.com's accent — every theme on the docs host wears it
 demo     = "https://rural-blog.owldraft.com/"
 download = "https://wordpress.org/themes/rural-blog/"
 support  = "https://wordpress.org/support/theme/rural-blog/"
