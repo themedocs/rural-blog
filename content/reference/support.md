@@ -60,7 +60,7 @@ a setting that is genuinely missing is exactly how the option list has grown.
 ## Elsewhere
 
 - **Documentation:** <https://docs.owldraft.com/rural-blog/>
-- **Theme page and changelog:** <https://owldraft.com/themes/rural-blog>
+- **Theme page and changelog:** <https://owldraft.com/themes/rural-blog/>
 - **Live demo:** <https://rural-blog.owldraft.com/>
 - **Theme directory:** <https://wordpress.org/themes/rural-blog/>
 
