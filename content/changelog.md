@@ -4,13 +4,22 @@ description: "Every released version of the Rural Blog theme, newest first."
 ---
 
 Every released version of Rural Blog, newest first, as recorded in the theme's
-`readme.txt`. Current version: **1.5.1**, which needs WordPress 6.0 and PHP 7.0.
+`readme.txt`. Current version: **1.5.2**, which needs WordPress 6.0 and PHP 7.0.
 Update from **Dashboard → Appearance → Themes** like any other WordPress.org
 theme — see [Update the theme](/rural-blog/get-started/update/).
 
 A change to a default never reaches a site that already exists: the theme writes
 your old value into the control on update, so a published blog keeps the look it
 had.
+
+## 1.5.2
+
+- **Fix:** An image sized in the editor no longer runs off the side of the page. A classic caption carries the width it was inserted at — `[caption width="1010"]` — and a block image you have dragged narrower carries its own; either one is a fixed number of pixels, so on a phone it pushed the page sideways, and on a desktop it did the same as soon as the number beat the width of the column. Both are now capped at the column, and the image scales down inside it.
+- **Fix:** A centred or floated image block shrinks to fit. WordPress sizes those figures as a table, and a table is never allowed to be narrower than what is inside it, so the cap above was ignored and a wide image kept its full width whatever the screen — worst on a phone, where there is least room. The figure is sized the ordinary way now, still hugging the image, and the caption still sits under it at the image's width.
+- **Fix:** An image floated left or right takes half the column at most, which is what the theme has always meant to draw. A block image ignored that and ran the full width, leaving no room for the text beside it, while a classic caption floated the same way behaved.
+- **Change:** The page keeps a fixed 20px margin either side on phones and tablets, where it used to keep 2% of the screen. On a 390px phone 2% is under 8px, so text and full-width images sat almost flush with the edge; the wide end of that band is within a few pixels of where it was.
+- **Change:** Images inside a post tell the browser the width they will actually be displayed at, so it can pick a smaller file from the ones WordPress made. Until now they announced the width of the upload — a 2560px photo claimed the whole viewport — and a phone downloaded a much larger file than it could show.
+- **Change:** The documentation and the demo have moved to [docs.owldraft.com/rural-blog](https://docs.owldraft.com/rural-blog/) and [rural-blog.owldraft.com](https://rural-blog.owldraft.com/). The links in the theme, in Appearance > Rural Blog and in the readme all point there.
 
 ## 1.5.1
 
